@@ -15,7 +15,7 @@ We have a solanoid valve that can water your plant automatically.
 
 ### Requirements
 
-* 1 ESP-8266 (NodeMcu)
+* 1 [ESP-8266](https://www.aliexpress.com/item/V3-Wireless-module-NodeMcu-4M-bytes-Lua-WIFI-Internet-of-Things-development-board-based-ESP8266-esp/32695765142.html?spm=2114.search0604.3.45.ce6c3b6bwHPccp&ws_ab_test=searchweb0_0,searchweb201602_9_10065_10068_319_317_10696_10084_453_10083_454_10618_10304_10307_10820_10821_537_10302_536_10843_10059_10884_10887_321_322_10103,searchweb201603_61,ppcSwitch_0&algo_expid=79c74ca9-cd5a-4f40-af20-ae2b6dd830a4-9&algo_pvid=79c74ca9-cd5a-4f40-af20-ae2b6dd830a4) (NodeMcu)
 * 1 DHT11 or a DHT22 if you want to have more accurate results
 * A PID sensor (Motion sensor)
 * Soil moisture sensor (Flying fish)
