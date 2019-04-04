@@ -38,6 +38,18 @@ application, and keep the default values for Domain, Location, Organization and 
 4. Keep the default plans for SDK for Node.js, Cloudant NoSQL DB and IoT Platform.
 
 5. Click on Create, provided on the bottom-right corner of the screen, to go ahead and deploy the
-Starter service 
+Starter service.
 
-6. 
+6. The deployment process takes couple of minutes to complete.
+
+7. Click the Hamburger-menu on the top left corner and select Resource list.
+
+8. You should see your application with an Up & Running status (Green dot) along the IoT
+Platform Service and the Cloudant database.
+Note: if the application is not Starting or Running, start it manually using the three- dotsmenu on the right.
+
+9. Click on the application name to open the information page on IBM Cloud. Examine the menus
+on the left.
+
+10. On the Overview page click on Visit App URL to browse to the Node-RED flow editor that you
+use to create your application.
