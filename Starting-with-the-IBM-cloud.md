@@ -25,3 +25,11 @@ this workshop we will use the Internet of Things Platform Starter kit.
 
 3. Follow the steps to create you IBMid
 
+## Deploy Internet of Things Platform
+
+1. Log into IBM Cloud (https://cloud.ibm.com/login) with your IBMid and access the Catalog.
+
+2. Choose to click on the Internet of Things Platform Starter service. This can be found in the
+“Starter Kits” section of the catalog.
+
+3. 
