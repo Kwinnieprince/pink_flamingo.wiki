@@ -144,3 +144,5 @@ device to IBM Watson IoT Platform. Verify and click Done.
 registration details as marked below. To get your device connected, you need to add the
 credentials to your device. So make a note of them, especially of the token since this is the
 last time that you’ll see it.
+
+7.
