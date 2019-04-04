@@ -32,4 +32,12 @@ this workshop we will use the Internet of Things Platform Starter kit.
 2. Choose to click on the Internet of Things Platform Starter service. This can be found in the
 “Starter Kits” section of the catalog.
 
-3. 
+3. Provide a unique App Name (e.g. My-initials-Workshop), which shall be the Host name for your
+application, and keep the default values for Domain, Location, Organization and Space.
+
+4. Keep the default plans for SDK for Node.js, Cloudant NoSQL DB and IoT Platform.
+
+5. Click on Create, provided on the bottom-right corner of the screen, to go ahead and deploy the
+Starter service 
+
+6. 

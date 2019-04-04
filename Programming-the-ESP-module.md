@@ -278,4 +278,4 @@ void mqttloop() {
 
 * PIR sensor (motion sensor)
   * This sensor can be used to detect motion of living creatures that are warm (the sensor uses infrared to detect warmth) and has 2 knobs that you can set up
-  <img src="https://github.com/Kwinnieprince/pink_flamingo/blob/master/pictures/pir-sensor.jpg" alt="earth sensor" width="300">
+  <img src="https://github.com/Kwinnieprince/pink_flamingo/blob/master/pictures/pir%20sensor.jpg" alt="earth sensor" width="300">
