@@ -16,3 +16,9 @@
   Our model looks something like this:
   <br>
   <img src="https://github.com/Kwinnieprince/pink_flamingo/blob/master/pictures/nodeRed.png" alt="NodeRed" width="600">
+
+### Adding a frontend to NodeRed
+* This is just personal preference and it is something to play around with.
+<br>
+Our frontend looks like this:
+![Frontend NodeRed](ttps://github.com/Kwinnieprince/pink_flamingo/blob/master/pictures/nodeRedFrontend.png)
