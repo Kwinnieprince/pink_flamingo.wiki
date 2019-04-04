@@ -1,4 +1,4 @@
-* First, we need to connect to the wifi
+* First, we need to connect the ESP8266 module to wifi
 
 ```C++
 // Library for wifi
@@ -52,8 +52,12 @@ void connectWifi(){
     #define MQTT_DEVICEID "Your-device-ID-here"
     #define MQTT_USER "use-token-auth"
     #define MQTT_TOKEN "Your-token here"
-    #define MQTT_TOPIC "iot-2/evt/status/fmt/json" // you can choose other topics if you dont't want to use the IBM cloud
-    #define MQTT_TOPIC_DISPLAY "iot-2/cmd/status/fmt/json" // you can choose other topics if you dont't want to use the IBM cloud
+
+    // you can choose other topics if you dont't want to use the IBM cloud
+    #define MQTT_TOPIC "iot-2/evt/status/fmt/json"
+
+    // you can choose other topics if you dont't want to use the IBM cloud
+    #define MQTT_TOPIC_DISPLAY "iot-2/cmd/status/fmt/json"
 
     WiFiClient espClient;
     PubSubClient client(espClient);
@@ -106,6 +110,23 @@ void mqttloop() {
     delay(500);
 
 }
+
+void reconnect() {
+  // Loop until we're reconnected
+  while (!client.connected()) {
+    Serial.print("Attempting MQTT connection...");
+
+    if (client.connect(MQTT_DEVICEID, MQTT_USER, MQTT_TOKEN)) {
+      Serial.println("connected");
+      client.subscribe(MQTT_TOPIC_DISPLAY );
+    } else {
+      Serial.print("failed, rc=");
+      Serial.print(client.state());
+      Serial.println(" try again in 2 seconds");
+      delay(2000);
+    }
+  }
+}
 ```
 
 * Once the MQTT connection is set up, we can start reading the values of the different sensors.
@@ -141,7 +162,19 @@ void setup() {
     pinMode(WATERKRAAN, OUTPUT);
 
     dht.begin();
+    connectWifi();
+
+    client.setServer(MQTT_HOST, MQTT_PORT);
 }
+
+//The loop for MQTT
+void loop() {  
+  //Mqtt loop
+    mqttloop();
+    Serial.println();
+    delay(5000);
+}
+
 
 float getTemperature(sensors_event_t event) {
     dht.temperature().getEvent(&event);
@@ -171,6 +204,56 @@ String getMoisture() {
 
 boolean getLight() {
    return !digitalRead(LightPIN);
+}
+
+//To handle the events of the sensor
+void handleEvents(float temp, float humidity, String moisture, boolean light) {
+  reactToLight(light);
+}
+
+//Used to react to the light
+void reactToLight(boolean light) {
+  if(!light) {
+    digitalWrite(LAMP, HIGH);
+    Serial.println("It's dark so i turn on the light");
+  }
+
+  else {
+    digitalWrite(LAMP, LOW);
+    Serial.println("No light needed to i turn off the light");
+  }
+}
+
+//The MQTT loop with added sensors
+void mqttloop() {
+
+    if (!client.connected()) {
+        reconnect();
+    }
+
+    client.loop();
+
+    sensors_event_t event;
+
+    float temp =  getTemperature(event);
+    float humidity = getHumidity(event);
+    String moisture = getMoisture();
+    boolean light = getLight();
+
+    handleEvents(temp, humidity, moisture, light);
+
+    String payload = "{\"data\":{\"temp\": " + String(temp,2) + ", \"air\": " + String(humidity,1) + ", \"earth\" : \"" +  moisture + "\" , \"light\" : " + light + "}}";
+
+
+    if (client.publish(MQTT_TOPIC, (char*) payload.c_str())) {
+        Serial.println(payload);
+    }else
+    {
+        Serial.println("publish failed");
+    }
+
+    delay(500);
+
 }
 
 ```
