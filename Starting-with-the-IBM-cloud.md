@@ -1,33 +1,33 @@
-# IBM Cloud
+## IBM Cloud
 
-## Introduction
+### Introduction
 
 IBM Cloud Catalog provides you with lots of services that can help to manage various aspects of
 your IT requirements. However, a developer would be interested in a service or set of services that
 shall expedite the process of configuring the IoT Application Development & deployment
 environment.
 
-* Browse to https://cloud.ibm.com/catalog and examine the IBM Cloud catalog. Note that you
+1. Browse to [https://cloud.ibm.com/catalog](https://cloud.ibm.com/catalog) and examine the IBM Cloud catalog. Note that you
 can also find Third Party services in the catalog.
 
-* Examine the categories on the left hand side of the screen.
+2. Examine the categories on the left hand side of the screen.
 
 A cloud application usually consists of one or more applications using several cloud services from
 the catalog. The Starter Kits section within the IBM Cloud Catalog offers you with a set of ready to
 use of one or more services, that are binded together with an Application of choice. In the scope of
 this workshop we will use the Internet of Things Platform Starter kit.
 
-## Create an IBMid on the IBM Cloud
+### Create an IBMid on the IBM Cloud
 
-1. Go to https://cloud.ibm.com/login
+1. Go to [https://cloud.ibm.com/login](https://cloud.ibm.com/login)
 
 2. Click Create an IBM Cloud account
 
 3. Follow the steps to create you IBMid
 
-## Deploy Internet of Things Platform
+### Deploy Internet of Things Platform
 
-1. Log into IBM Cloud (https://cloud.ibm.com/login) with your IBMid and access the Catalog.
+1. Log into IBM Cloud [https://cloud.ibm.com/login](https://cloud.ibm.com/login) with your IBMid and access the Catalog.
 
 2. Choose to click on the Internet of Things Platform Starter service. This can be found in the
 “Starter Kits” section of the catalog.
@@ -54,7 +54,7 @@ on the left.
 10. On the Overview page click on Visit App URL to browse to the Node-RED flow editor that you
 use to create your application.
 
-## The IoTP Starter sample application
+### The IoTP Starter sample application
 
 1. Browse to your IBM Cloud dashboard (hamburger-menu on the top left corner and select
 Dashboard).
@@ -77,9 +77,9 @@ Application environment.
 editor. Click on the Go to your Node-RED flow editor to launch the editor and get started
 with your first flow.
 
-## Devices in IBM Watson Iot Platform
+### Devices in IBM Watson Iot Platform
 
-1. Open a browser window and go to https://cloud.ibm.com/login and login to your account.
+1. Open a browser window and go to [https://cloud.ibm.com/login](https://cloud.ibm.com/login) and login to your account.
 
 2. Go to the Dashboard by clicking on the top left so-called “Hamburger-icon” and selecting
 “Dashboard”.
@@ -97,7 +97,7 @@ their live and historical data.
 that is created for you to identify your instance of the Watson IoT Platform service. Here
 you can add, connect and manage your IoT devices.
 
-### Create Device Type
+#### Create Device Type
 
 1. In the IBM Watson IoT Platform dashboard, click DEVICES menu.
 
@@ -118,7 +118,7 @@ devices that are assigned this device type. Attributes that you do not define ma
 edited individually later when you add the device. Define the selected attributes
 Manufacturer and Model as shown below, then click Done.
 
-### Add Device in IBM Watson IoT Platform
+#### Add Device in IBM Watson IoT Platform
 
 1. In the IBM Watson IoT Platform dashboard choose the Devices menu on the left, click the
 Browse tab and then Add Device button as shown below.
