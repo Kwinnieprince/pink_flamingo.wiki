@@ -39,10 +39,10 @@ We have a solanoid valve that can water your plant automatically.
 
 3. Connect the sensors to the ESP module
 
-    <img src="pictures/earthSensor.png" alt="earth sensor" width="300">
-    <img src="pictures/airSensor.png" alt="earth sensor" width="300">
-    <img src="pictures/Led.png" alt="earth sensor" width="300">
-    <img src="pictures/lightSenor.png" alt="earth sensor" width="300">
-    <img src="pictures/relay.png" alt="earth sensor" width="300">
+    <img src="https://github.com/Kwinnieprince/pink_flamingo/blob/master/pictures/earthSensor.png" alt="earth sensor" width="300">
+    <img src="https://github.com/Kwinnieprince/pink_flamingo/blob/master/pictures/airSensor.png" alt="earth sensor" width="300">
+    <img src="https://github.com/Kwinnieprince/pink_flamingo/blob/master/pictures/Led.png" alt="earth sensor" width="300">
+    <img src="https://github.com/Kwinnieprince/pink_flamingo/blob/master/pictures/lightSenor.png" alt="earth sensor" width="300">
+    <img src="https://github.com/Kwinnieprince/pink_flamingo/blob/master/pictures/relay.png" alt="earth sensor" width="300">
 
 4. Now we can start programming the ESP module and use the IBM cloud
