@@ -257,3 +257,24 @@ void mqttloop() {
 }
 
 ```
+
+### More information about the sensors
+
+* Light sensor
+  * Can be used with an digital input or analog input. Of you use the digital one, then the sensor can detect if there is ligt (puts out a 0) or when there is no light (puts out a 1).
+  * If you use the sensor to monitor lumen, then you will need to use the serial port on the ESP module. The ESP has just one serial port so you will need to choose what you want to use.
+
+* Soil humidity sensor
+  * the soil humidity sensor can also be used with an analog or digital input. If you use it dititally, then it detects if there is water (Yes or no)
+  * If you use it serially, you can monitor multiple values. See abobe for more information
+
+* DHT11 Temperature and humidity sensor
+  * The sensor can read the humidity and temperature and can be used with a digital input. You will need to use a library for this
+
+  ```C++
+    #include <DHT.h>
+    #include <DHT_U.h>
+  ```
+
+* PIR sensor (motion sensor)
+  * This sensor can be used to detect motion of living creatures that are warm (the sensor uses infrared to detect warmth) and has 2 knobs that you can set up
