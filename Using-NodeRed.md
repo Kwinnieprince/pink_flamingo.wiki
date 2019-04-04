@@ -15,4 +15,4 @@
   <br>
   Our model looks something like this:
   <br>
-  <img src="https://github.com/Kwinnieprince/pink_flamingo/blob/master/pictures/nodeRed.png" alt="NodeRed" width="500">
+  <img src="https://github.com/Kwinnieprince/pink_flamingo/blob/master/pictures/nodeRed.png" alt="NodeRed" width="600">
