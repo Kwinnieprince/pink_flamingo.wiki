@@ -21,4 +21,4 @@
 * This is just personal preference and it is something to play around with.
 <br>
 Our frontend looks like this:
-![Frontend NodeRed](https://github.com/Kwinnieprince/pink_flamingo/blob/master/pictures/nodeRedFrontend.png)
+ <img src="https://github.com/Kwinnieprince/pink_flamingo/blob/master/pictures/nodeRedFrontend.png" alt="NodeRed Frontend">
