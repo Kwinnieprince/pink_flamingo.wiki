@@ -10,8 +10,8 @@ We have a solanoid valve that can water your plant automatically.
 
 * Requirements
 * [Programming the ESP module](https://github.com/Kwinnieprince/pink_flamingo/wiki/Programming-the-ESP-module)
-* Starting with the IBM cloud
-* Using NodeRed
+* [Starting with the IBM cloud](https://github.com/Kwinnieprince/pink_flamingo/wiki/Starting-with-the-IBM-cloud)
+* [Using NodeRed](https://github.com/Kwinnieprince/pink_flamingo/wiki/Starting-with-the-IBM-cloud)
 
 ### Requirements
 
