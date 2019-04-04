@@ -145,4 +145,5 @@ registration details as marked below. To get your device connected, you need to 
 credentials to your device. So make a note of them, especially of the token since this is the
 last time that you’ll see it.
 
-7.
+7.Click the browser’s Back button to get back to the main dashboard and observe that the
+device is added in your Organization.
