@@ -33,7 +33,7 @@ We have a solanoid valve that can water your plant automatically.
 
 1. set the ESP module on a breadboard
 
-    <img src="pictures/IMG_7188.jpg" alt="esp module" width="300">
+    <img src="https://github.com/Kwinnieprince/pink_flamingo/blob/master/pictures/IMG_7188.jpg" alt="esp module" width="300">
 
 2. Setup the sensors on the breadboard and set the voltage pins correctly
 
