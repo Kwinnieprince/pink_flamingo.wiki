@@ -1,5 +1,9 @@
 # Pink flamingo's automated plant health system
 
+## Image of the project
+
+<img src="https://github.com/Kwinnieprince/pink_flamingo/blob/master/pictures/IMG_8583.jpg" alt="earth sensor" width="600">
+
 ## Introduction
 
 This school project is a projcet to monitor the health of a plant.
